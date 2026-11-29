@@ -43,7 +43,6 @@ hysteria2://329e13e4-ee7c-4802-ac72-5fcab79c2402@forshynewh.duckdns.org:443?inse
 hysteria2://329e13e4-ee7c-4802-ac72-5fcab79c2402@forshynewh.duckdns.org:443?sni=forshynewh.duckdns.org#@OutlineReleasedKey
 hysteria2://48ef13ac-d89e-4da0-8db4-c6aa72db4918@fr.song69.fun:28152?sni=fr.song69.fun&security=tls#@V2ray_Collector
 hysteria2://4b1be712-774c-4b65-8491-a3339e124a70@194.76.147.34:443?sni=hys-eu.letsconnectpoint.com#@V2ray_Collector
-hysteria2://529f1911-04d5-4427-94b9-c851fd459a27@nl-hy-test.tcp-reset-club.net:443?sni=nl-hy-test.tcp-reset-club.net#@OutlineReleasedKey
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@212.34.137.105:443/?insecure=1&sni=shorts.blog-forme.ru#@V2ray_Collector
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@212.34.137.105:443?insecure=1&alpn=h3&sni=shorts.blog-forme.ru#@OutlineReleasedKey
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@212.34.137.105:443?insecure=1&security=tls&sni=shorts.blog-forme.ru#@V2ray_Collector
@@ -55,6 +54,7 @@ hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@212.34.137.105:443?sni=shorts.b
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24403?security=tls&insecure=0&sni=docs.blog-forme.ru#Freenetv%40
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24403?sni=docs.blog-forme.ru#@V2ray_Collector
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24403?sni=docs.blog-forme.ru&fp=firefox#@OutlineReleasedKey
+hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24403?sni=docs.blog-forme.ru&insecure=0#@OutlineReleasedKey
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24433?fp=chrome&security=tls&sni=lakes.blog-forme.ru#@V2ray_Collector
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24433?fp=chrome&sni=lakes.blog-forme.ru#@V2ray_Collector
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24433?security=tls&sni=lakes.blog-forme.ru#@V2ray_Collector
