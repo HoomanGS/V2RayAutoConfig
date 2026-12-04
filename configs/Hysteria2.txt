@@ -64,6 +64,7 @@ hysteria2://63e1b9462d708b56d5d5a0267cffecdc@promo3.goonars.com:443?security=tls
 hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?headerType=none&encryption=none&sni=de2-balance.rezproffx.ru#@V2ray_Collector
 hysteria2://6da2c981-8c77-4340-bda3-93399b7aea26@163.245.41.48:443?sni=blogs.blog-forme.ru&insecure=1#@V2ray_Collector
 hysteria2://6da2c981-8c77-4340-bda3-93399b7aea26@store.blog-forme.ru:443/#@V2ray_Collector
+hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com:443?insecure=1&sni=c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com#@V2ray_Collector
 hysteria2://769f34f0-1500-488f-b414-03bc90666502@95.143.196.97:443?security=tls&sni=se.mimowhat.online#@V2ray_Collector
 hysteria2://769f34f0-1500-488f-b414-03bc90666502@95.143.196.97:443?sni=se.mimowhat.online#@V2ray_Collector
 hysteria2://769f34f0-1500-488f-b414-03bc90666502@95.143.196.97:443?sni=se.mimowhat.online&insecure=1#@V2ray_Collector
@@ -95,6 +96,7 @@ hysteria2://9a9f167d-b461-466f-be50-f0ffd598a6f8@87.121.112.83:443?sni=bulghys.l
 hysteria2://Cqx5aT9Zux@185.200.199.179:54706?insecure=1#@OutlineReleasedKey
 hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?insecure=0&sni=de2.substituteme.space&obfs=&obfs-password=#@V2ray_Collector
 hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space#@V2ray_Collector
+hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space&path=%2f&allow_insecure=1#@V2ray_Collector
 hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@de2.substituteme.space:443?sni=de2.substituteme.space&security=tls#@V2ray_Collector
 hysteria2://STYyftThFn@85.121.123.197:12765?sni=freedom.chenlan.top#@OutlineReleasedKey
 hysteria2://a0052f4f-4c63-0002-a16f-ab2d5d718cd3@192.142.23.46:443?insecure=1&sni=diffoscope.com#@V2ray_Collector
